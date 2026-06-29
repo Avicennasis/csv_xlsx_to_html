@@ -2,7 +2,7 @@
 
 # About CSV/XLSX to HTML project
 
-Get student information (rows) from files and convert into html. The program will generate a html file. For staffs at Gettysburg College who work with dotCMS system, we can copy source code from that file and paste it into the dotCMS editing page, especially for editing Dean's Honor List and Dean's Commendation List.
+Get student information (rows) from files and convert into html. The program will generate an HTML file. For staffs at Gettysburg College who work with dotCMS system, we can copy source code from that file and paste it into the dotCMS editing page, especially for editing Dean's Honor List and Dean's Commendation List.
 
 ---
 
@@ -23,7 +23,7 @@ Get student information (rows) from files and convert into html. The program wil
 ## Codebase:
 
   * Data folder:
-    * `file_name.csv` or `file_name.xlsx`: the files that need to be convert into html. Data is stored as a table following [our format](#Files-format).
+    * `file_name.csv` or `file_name.xlsx`: the files that need to be converted into html. Data is stored as a table following [our format](#Files-format).
   * Doc folder:
     * `model.jpg`: the structure of this program as a UML graph.
   * Output folder:
@@ -33,7 +33,7 @@ Get student information (rows) from files and convert into html. The program wil
       * `table_id`: each table will have only one unique id
       * `table_name`: name of table
       * `rows`: each row is a student with information stored as Dictionary
-    * `reader.py`: contains object-oriented class `Reader` needed to pass parameter: data file path as `str`. This class reads data from `.csv` or `.xlsx` file and store data in each class each as `rows` in `Table` object.
+    * `reader.py`: contains object-oriented class `Reader` needed to pass parameter: data file path as `str`. This class reads data from `.csv` or `.xlsx` file and stores data in each class as `rows` in `Table` object.
     * `page.py`: contains object-oriented class `Page` needed to pass parameter: a `Reader` object. This class contains skeleton structure for HTML file.
   * `main.py`: the main file to run this program.
   * `requirements.txt`: contains required libraries and their version. Follow [How to run the package](#How-to-run-the-package) section to know how to use this file.
@@ -73,7 +73,7 @@ File format:
   - Python 3
 
 2. Run this in bash:
-  - Install related python library:
+  - Install related python libraries:
   ```
   pip3 install -r ./requirements.txt
   ```
